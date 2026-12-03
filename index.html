@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dark Content Factory — Sua fábrica de Shorts, no ar hoje</title>
+  <meta name="description" content="Transforme vídeos longos em Shorts verticais com IA: corte, legenda, narração, capa e publicação. Receba o projeto + guia completo e suba tudo com Claude Code ou OpenCode por R$ 49,90.">
+  <meta name="theme-color" content="#09090b">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Dark Content Factory — Sua fábrica de Shorts, no ar hoje">
+  <meta property="og:description" content="Corte, legenda, narração, capa e publicação com IA. Projeto + guia completo por R$ 49,90.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dark Content Factory — Sua fábrica de Shorts, no ar hoje">
+  <meta name="twitter:description" content="Corte, legenda, narração, capa e publicação com IA. Projeto + guia completo por R$ 49,90.">
+  <meta name="twitter:image" content="assets/img/og.jpg">
+
+  <link rel="icon" href="assets/vector/logo-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Dark Content Factory",
+    "description": "Sistema de produção de Shorts com IA: corte, legenda, narração, capa e publicação. Inclui projeto completo, guia de instalação e 4 prompts para Claude Code ou OpenCode.",
+    "brand": { "@type": "Brand", "name": "Dark Content Factory" },
+    "image": "assets/img/og.jpg",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "BRL",
+      "price": "49.90",
+      "availability": "https://schema.org/InStock",
+      "url": "https://darkcontentfactory.com"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Sprite de ícones -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></symbol>
+    <symbol id="i-captions" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4M7 11h2M11 11h6"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h8l-1 8 10-12h-8l1-8Z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-wand" viewBox="0 0 24 24"><path d="m15 4 5 5L8 21H3v-5L15 4Z"/><path d="m13 6 5 5"/></symbol>
+  </svg>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#topo" aria-label="Dark Content Factory — início">
+        <img src="assets/vector/logo-mark.svg" alt="" width="36" height="36">
+        <span class="brand-text">Dark Content <b>Factory</b></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#por-dentro">Por dentro</a>
+        <a href="#oferta">O que você recebe</a>
+        <a href="#faq">Dúvidas</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="#oferta" data-checkout>Quero começar</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <svg class="icon"><use href="#i-menu"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="topo">
+      <div class="hero-bg" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline preload="none" poster="assets/video/hero-poster.webp">
+          <source src="assets/video/hero-aurora.webm" type="video/webm">
+        </video>
+        <div class="hero-grid"></div>
+        <div class="hero-fade"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse-dot"></span> Para criadores que querem volume</p>
+          <h1>Sua fábrica<br>de <span class="grad">Shorts</span>,<br><span class="hero-outline">no ar hoje.</span></h1>
+          <p class="hero-sub">Transforme vídeos longos em Shorts verticais com IA: corte, legenda, narração, capa e publicação. Receba o projeto + guia completo e suba tudo com <strong>Claude Code</strong> ou <strong>OpenCode</strong> — sem editar manualmente.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#oferta" data-checkout>
+              Quero minha fábrica — R$ 49,90
+              <svg class="icon"><use href="#i-arrow"></use></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#como-funciona">
+              <span class="play-dot"><svg class="icon"><use href="#i-play"></use></svg></span>
+              Ver como funciona
+            </a>
+          </div>
+
+          <ul class="trust-row" aria-label="Incluído na compra">
+            <li><svg class="icon"><use href="#i-check"></use></svg> Acesso imediato</li>
+            <li><svg class="icon"><use href="#i-check"></use></svg> Pagamento seguro</li>
+            <li><svg class="icon"><use href="#i-check"></use></svg> Guia completo</li>
+            <li><svg class="icon"><use href="#i-check"></use></svg> Suporte na instalação</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" id="hero-visual">
+          <div class="app-window" data-tilt>
+            <div class="app-bar">
+              <span class="app-dots"><i></i><i></i><i></i></span>
+              <span class="app-url">darkcontentfactory.app / lotes</span>
+              <span class="app-live"><i></i> ao vivo</span>
+            </div>
+            <div class="app-body">
+              <aside class="app-side" aria-hidden="true">
+                <span class="side-logo"></span>
+                <span class="side-item active"></span>
+                <span class="side-item"></span>
+                <span class="side-item"></span>
+                <span class="side-item"></span>
+                <span class="side-item"></span>
+              </aside>
+              <div class="app-main">
+                <div class="app-head">
+                  <div>
+                    <p class="app-kicker">LOTE #019</p>
+                    <h2>Pipeline em produção</h2>
+                  </div>
+                  <span class="badge badge-live"><i></i> 68%</span>
+                </div>
+
+                <div class="progress"><span style="--p:68%"></span></div>
+
+                <div class="steps">
+                  <span class="step done"><svg class="icon"><use href="#i-check"></use></svg> Ingestão</span>
+                  <span class="step done"><svg class="icon"><use href="#i-check"></use></svg> Transcrição</span>
+                  <span class="step done"><svg class="icon"><use href="#i-check"></use></svg> Cenas</span>
+                  <span class="step done"><svg class="icon"><use href="#i-check"></use></svg> Áudio</span>
+                  <span class="step done"><svg class="icon"><use href="#i-check"></use></svg> Candidatos</span>
+                  <span class="step active"><span class="spinner"></span> IA</span>
+                  <span class="step"><span class="dot"></span> Seleção</span>
+                  <span class="step"><span class="dot"></span> Render</span>
+                  <span class="step"><span class="dot"></span> Títulos</span>
+                  <span class="step"><span class="dot"></span> Capas</span>
+                </div>
+
+                <div class="app-lower">
+                  <div class="app-preview">
+                    <div class="phone">
+                      <img src="assets/vector/portrait.svg" alt="" width="180" height="320">
+                      <span class="phone-caption">SEU PRÓXIMO<br>SHORT</span>
+                      <span class="phone-play"><svg class="icon"><use href="#i-play"></use></svg></span>
+                    </div>
+                  </div>
+                  <div class="app-stats">
+                    <div class="mini-stat"><span class="mini-label">Clipes prontos</span><strong>5</strong></div>
+                    <div class="mini-stat"><span class="mini-label">Nota média</span><strong>84</strong></div>
+                    <div class="mini-stat"><span class="mini-label">Tempo</span><strong>02:41</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-1">
+            <span class="float-icon"><svg class="icon"><use href="#i-captions"></use></svg></span>
+            <div><strong>Legenda gerada</strong><small>estilo queimado</small></div>
+          </div>
+          <div class="float-card float-2">
+            <span class="float-icon lime"><svg class="icon"><use href="#i-check"></use></svg></span>
+            <div><strong>5 Shorts prontos</strong><small>para revisar</small></div>
+          </div>
+          <div class="float-card float-3">
+            <span class="float-icon"><svg class="icon"><use href="#i-mic"></use></svg></span>
+            <div><strong>Voz PT-BR</strong><small>narração por IA</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Corte inteligente</span><i>·</i><span>Legenda queimada</span><i>·</i><span>Narração por IA</span><i>·</i><span>Thumbnail</span><i>·</i><span>YouTube + TikTok</span><i>·</i><span>Revisão humana</span><i>·</i>
+        <span>Corte inteligente</span><i>·</i><span>Legenda queimada</span><i>·</i><span>Narração por IA</span><i>·</i><span>Thumbnail</span><i>·</i><span>YouTube + TikTok</span><i>·</i><span>Revisão humana</span><i>·</i>
+      </div>
+    </div>
+
+    <!-- PROBLEMA -->
+    <section class="section problem" id="problema">
+      <div class="container split">
+        <div class="split-left" data-reveal>
+          <p class="eyebrow">O problema</p>
+          <h2>Você não precisa de mais um editor.<br><span class="muted">Precisa de um sistema.</span></h2>
+        </div>
+        <div class="split-right" data-reveal>
+          <p class="lead">Editar Shorts manualmente consome horas que você não tem. A Dark Content Factory pega o vídeo bruto e entrega clipes prontos para revisar e publicar — com legenda, enquadramento, narração e capa.</p>
+          <div class="stats">
+            <div class="stat"><strong data-count="10">10</strong><span>etapas automáticas</span></div>
+            <div class="stat"><strong data-count="20" data-prefix="até ">até 20</strong><span>Shorts por vídeo</span></div>
+            <div class="stat"><strong data-count="1">1</strong><span>prompt para subir</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section features" id="recursos">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">A fábrica</p>
+          <h2>Tudo o que uma fábrica precisa.</h2>
+          <p class="section-sub">Um fluxo só, do vídeo bruto ao Short publicado. Sem assinatura de editor, sem exportar para cinco ferramentas.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature" data-reveal>
+            <span class="feature-icon"><svg class="icon"><use href="#i-scissors"></use></svg></span>
+            <h3>Corte com critério</h3>
+            <p>A IA lê transcrição, áudio e cenas para encontrar os melhores trechos. Não é corte aleatório por tempo.</p>
+          </article>
+          <article class="feature" data-reveal>
+            <span class="feature-icon"><svg class="icon"><use href="#i-captions"></use></svg></span>
+            <h3>Legenda queimada</h3>
+            <p>Estilos prontos, sincronia automática e destaque de palavras. O Short já sai pronto para o feed.</p>
+          </article>
+          <article class="feature" data-reveal>
+            <span class="feature-icon"><svg class="icon"><use href="#i-mic"></use></svg></span>
+            <h3>Narração por IA</h3>
+            <p>Voz PT-BR para narração ou troca de áudio. Use a voz da sua marca e mantenha o tom consistente.</p>
+          </article>
+          <article class="feature" data-reveal>
+            <span class="feature-icon"><svg class="icon"><use href="#i-image"></use></svg></span>
+            <h3>Capa e metadados</h3>
+            <p>Título, descrição, hashtags e thumbnail gerados a partir do conteúdo. Menos tempo no detalhe.</p>
+          </article>
+          <article class="feature" data-reveal>
+            <span class="feature-icon"><svg class="icon"><use href="#i-send"></use></svg></span>
+            <h3>Publicação integrada</h3>
+            <p>YouTube e TikTok conectados. Agende ou publique na hora, com revisão humana antes de qualquer envio.</p>
+          </article>
+          <article class="feature" data-reveal>
+            <span class="feature-icon"><svg class="icon"><use href="#i-shield"></use></svg></span>
+            <h3>Você no controle</h3>
+            <p>Nada é publicado sem aprovação. Aprove, rejeite e ajuste no Estúdio antes de ir para o canal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWCASE -->
+    <section class="section showcase" id="por-dentro">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Por dentro</p>
+          <h2>É assim que você vai operar.</h2>
+          <p class="section-sub">Telas reais do produto. Clique nas abas para ver o fluxo completo.</p>
+        </div>
+
+        <div class="showcase-tabs" role="tablist" aria-label="Telas do produto" data-reveal>
+          <button class="tab is-active" role="tab" id="tab-importar" aria-selected="true" aria-controls="panel-importar" tabindex="0">Importar</button>
+          <button class="tab" role="tab" id="tab-pipeline" aria-selected="false" aria-controls="panel-pipeline" tabindex="-1">Pipeline</button>
+          <button class="tab" role="tab" id="tab-review" aria-selected="false" aria-controls="panel-review" tabindex="-1">Review</button>
+          <button class="tab" role="tab" id="tab-criar" aria-selected="false" aria-controls="panel-criar" tabindex="-1">Criar</button>
+          <button class="tab" role="tab" id="tab-estudio" aria-selected="false" aria-controls="panel-estudio" tabindex="-1">Estúdio</button>
+        </div>
+
+        <div class="showcase-stage" data-reveal>
+          <div class="panel is-active" role="tabpanel" id="panel-importar" aria-labelledby="tab-importar">
+            <div class="browser">
+              <div class="browser-bar"><span class="app-dots"><i></i><i></i><i></i></span><span class="browser-url">127.0.0.1:5173/import</span></div>
+              <img src="assets/img/importar.webp" alt="Tela de importação da Dark Content Factory com abas para arquivo, caminho, URL, áudio e vídeo" loading="lazy" width="1400" height="694">
+            </div>
+            <div class="panel-notes">
+              <span><svg class="icon"><use href="#i-check"></use></svg> Arquivo, link, áudio ou vídeo de fundo</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Direitos de uso e opções por lote</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Cada fonte vira um lote independente</span>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-pipeline" aria-labelledby="tab-pipeline" hidden>
+            <div class="browser">
+              <div class="browser-bar"><span class="app-dots"><i></i><i></i><i></i></span><span class="browser-url">127.0.0.1:5173/lotes/019</span></div>
+              <img src="assets/img/pipeline.webp" alt="As dez etapas do pipeline da Dark Content Factory com status concluído" loading="lazy" width="1400" height="429">
+            </div>
+            <div class="panel-notes">
+              <span><svg class="icon"><use href="#i-check"></use></svg> 10 etapas com progresso em tempo real</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Reprocessar sem perder o lote</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Status claro: pronto, parcial ou falhou</span>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-review" aria-labelledby="tab-review" hidden>
+            <div class="review-mock">
+              <div class="review-head">
+                <div>
+                  <p class="review-kicker">LOTE #019</p>
+                  <h3>Review</h3>
+                  <p class="review-sub">5 Shorts prontos para aprovar</p>
+                </div>
+                <div class="review-bulk">
+                  <span class="pill">Aprovar nota ≥ 75</span>
+                  <span class="pill pill-lime">Aprovar selecionados</span>
+                </div>
+              </div>
+
+              <div class="review-body">
+                <div class="review-grid">
+                  <article class="r-card is-selected">
+                    <div class="r-thumb r-g1"><span class="r-rank">#01</span><span class="r-score">92</span><span class="r-cap">O melhor<br>começo</span></div>
+                    <div class="r-foot"><span class="r-ok"><svg class="icon"><use href="#i-check"></use></svg></span><span class="r-time">0:34</span><span class="r-no"><svg class="icon"><use href="#i-close"></use></svg></span></div>
+                  </article>
+                  <article class="r-card">
+                    <div class="r-thumb r-g2"><span class="r-rank">#02</span><span class="r-score">88</span><span class="r-cap">A virada<br>da história</span></div>
+                    <div class="r-foot"><span class="r-ok"><svg class="icon"><use href="#i-check"></use></svg></span><span class="r-time">0:41</span><span class="r-no"><svg class="icon"><use href="#i-close"></use></svg></span></div>
+                  </article>
+                  <article class="r-card">
+                    <div class="r-thumb r-g3"><span class="r-rank">#03</span><span class="r-score">84</span><span class="r-cap">A frase que<br>fica</span></div>
+                    <div class="r-foot"><span class="r-ok"><svg class="icon"><use href="#i-check"></use></svg></span><span class="r-time">0:28</span><span class="r-no"><svg class="icon"><use href="#i-close"></use></svg></span></div>
+                  </article>
+                  <article class="r-card">
+                    <div class="r-thumb r-g4"><span class="r-rank">#04</span><span class="r-score">79</span><span class="r-cap">O detalhe<br>inesperado</span></div>
+                    <div class="r-foot"><span class="r-ok"><svg class="icon"><use href="#i-check"></use></svg></span><span class="r-time">0:37</span><span class="r-no"><svg class="icon"><use href="#i-close"></use></svg></span></div>
+                  </article>
+                  <article class="r-card">
+                    <div class="r-thumb r-g5"><span class="r-rank">#05</span><span class="r-score">76</span><span class="r-cap">Fechamento<br>forte</span></div>
+                    <div class="r-foot"><span class="r-ok"><svg class="icon"><use href="#i-check"></use></svg></span><span class="r-time">0:31</span><span class="r-no"><svg class="icon"><use href="#i-close"></use></svg></span></div>
+                  </article>
+                </div>
+
+                <div class="review-preview">
+                  <div class="r-phone">
+                    <img src="assets/vector/portrait.svg" alt="" width="220" height="391">
+                    <span class="r-phone-cap">SEU PRÓXIMO<br>SHORT</span>
+                    <span class="r-phone-play"><svg class="icon"><use href="#i-play"></use></svg></span>
+                    <span class="r-phone-bar"></span>
+                  </div>
+                  <div class="r-preview-meta"><strong>#01 · nota 92</strong><span>0:34 · pronto para publicar</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="panel-notes">
+              <span><svg class="icon"><use href="#i-check"></use></svg> Aprove com A, rejeite com R</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Ajuste fino no Estúdio</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Nada publica sem sua aprovação</span>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-criar" aria-labelledby="tab-criar" hidden>
+            <div class="browser">
+              <div class="browser-bar"><span class="app-dots"><i></i><i></i><i></i></span><span class="browser-url">127.0.0.1:5173/criar</span></div>
+              <img src="assets/img/criar.webp" alt="Tela de criação com roteiro, narração por IA e prévia do vídeo vertical" loading="lazy" width="1117" height="751">
+            </div>
+            <div class="panel-notes">
+              <span><svg class="icon"><use href="#i-check"></use></svg> Roteiro gerado a partir de um tema</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Voz, estabilidade e velocidade ajustáveis</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Prévia antes de renderizar</span>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-estudio" aria-labelledby="tab-estudio" hidden>
+            <div class="browser">
+              <div class="browser-bar"><span class="app-dots"><i></i><i></i><i></i></span><span class="browser-url">127.0.0.1:5173/estudio</span></div>
+              <img src="assets/img/estudio.webp" alt="Grade do Estúdio com Shorts verticais e status de cada vídeo" loading="lazy" width="1146" height="750">
+            </div>
+            <div class="panel-notes">
+              <span><svg class="icon"><use href="#i-check"></use></svg> Timeline, cortes e enquadramento</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Fundo, legenda e thumbnail</span>
+              <span><svg class="icon"><use href="#i-check"></use></svg> Prévia instantânea antes de renderizar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section how" id="como-funciona">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Como funciona</p>
+          <h2>Do pagamento ao primeiro Short.</h2>
+          <p class="section-sub">Três passos. Nenhum comando manual. A parte técnica fica com o agente.</p>
+        </div>
+
+        <div class="how-grid">
+          <article class="how-card" data-reveal>
+            <span class="how-num">01</span>
+            <span class="feature-icon"><svg class="icon"><use href="#i-zap"></use></svg></span>
+            <h3>Pague e receba</h3>
+            <p>Checkout seguro. Assim que o pagamento é confirmado, seu acesso é liberado por e-mail.</p>
+            <span class="how-tag"><svg class="icon"><use href="#i-clock"></use></svg> imediato</span>
+          </article>
+          <article class="how-card" data-reveal>
+            <span class="how-num">02</span>
+            <span class="feature-icon"><svg class="icon"><use href="#i-wand"></use></svg></span>
+            <h3>Abra com um agente</h3>
+            <p>Cole o Prompt 01 no Claude Code ou no OpenCode. Ele instala, configura e sobe a aplicação por você.</p>
+            <div class="agent-chips"><span>Claude Code</span><span>OpenCode</span></div>
+          </article>
+          <article class="how-card" data-reveal>
+            <span class="how-num">03</span>
+            <span class="feature-icon"><svg class="icon"><use href="#i-film"></use></svg></span>
+            <h3>Importe e publique</h3>
+            <p>Jogue o vídeo, acompanhe as 10 etapas e aprove os Shorts. O resto é com a fábrica.</p>
+            <span class="how-tag"><svg class="icon"><use href="#i-check"></use></svg> você no controle</span>
+          </article>
+        </div>
+
+        <div class="agent-block" data-reveal>
+          <div class="agent-copy">
+            <p class="eyebrow">Você não vai fazer manualmente</p>
+            <h2>O agente instala.<br>Você só decide.</h2>
+            <p class="lead">Ao receber os arquivos, abra a pasta no Claude Code ou no OpenCode e cole o prompt. Ele detecta o sistema, instala as dependências, sobe a API e a interface, e valida tudo. <strong>Nossa intenção é você começar a usar no mesmo dia.</strong></p>
+            <ul class="check-list">
+              <li><svg class="icon"><use href="#i-check"></use></svg> Detecta Windows, macOS ou Linux</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> Instala Python, Node e ffmpeg</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> Configura o ambiente e valida a saúde</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> Não inventa chaves nem imprime segredos</li>
+            </ul>
+          </div>
+
+          <div class="terminal-wrap">
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span class="app-dots"><i></i><i></i><i></i></span>
+                <span class="terminal-title">Claude Code — instalação</span>
+                <button class="copy-btn" id="copy-prompt" type="button" aria-label="Copiar Prompt 01">
+                  <svg class="icon"><use href="#i-copy"></use></svg>
+                  <span>Copiar prompt</span>
+                </button>
+              </div>
+              <pre class="terminal-body" id="terminal" aria-live="polite"><code><span class="t-prompt">›</span> <span class="t-type" id="type-line"></span><span class="caret" id="caret"></span></code><span id="terminal-output"></span></pre>
+              <div class="terminal-status" id="terminal-status" hidden>
+                <span><svg class="icon"><use href="#i-check"></use></svg> API + interface no ar</span>
+                <span class="t-url">http://127.0.0.1:5173</span>
+              </div>
+            </div>
+            <p class="terminal-note">Prompt 01 incluso no guia. É só copiar, colar e responder.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="section offer" id="oferta">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow">A oferta</p>
+          <h2>O que você recebe.</h2>
+          <p class="section-sub">Tudo o que precisa para subir a fábrica e produzir no mesmo dia.</p>
+        </div>
+
+        <div class="offer-grid">
+          <div class="deliverables" data-reveal>
+            <article class="deliverable">
+              <span class="deliverable-icon"><svg class="icon"><use href="#i-layers"></use></svg></span>
+              <div><h3>Projeto completo</h3><p>Código, workers, integrações, configuração e banco. A aplicação inteira, pronta para rodar.</p></div>
+            </article>
+            <article class="deliverable">
+              <span class="deliverable-icon"><svg class="icon"><use href="#i-download"></use></svg></span>
+              <div><h3>Guia de instalação e chaves</h3><p>28 páginas em PDF: 8 credenciais, onde colar, como validar e checklist imprimível.</p></div>
+            </article>
+            <article class="deliverable">
+              <span class="deliverable-icon"><svg class="icon"><use href="#i-wand"></use></svg></span>
+              <div><h3>4 prompts prontos</h3><p>Instalar, configurar chaves, conectar contas e diagnosticar. Feitos para colar no agente.</p></div>
+            </article>
+            <article class="deliverable">
+              <span class="deliverable-icon"><svg class="icon"><use href="#i-check"></use></svg></span>
+              <div><h3>Checklist de primeiro uso</h3><p>Do primeiro vídeo ao Short aprovado. Para não esquecer nenhuma etapa.</p></div>
+            </article>
+            <p class="offer-note"><svg class="icon"><use href="#i-shield"></use></svg> Licença de uso para seus canais. Revenda tem licença própria.</p>
+          </div>
+
+          <aside class="price-card" data-reveal>
+            <span class="price-badge">ACESSO IMEDIATO</span>
+            <p class="price-kicker">Dark Content Factory</p>
+            <div class="price"><span class="currency">R$</span><strong>49</strong><span class="cents">,90</span></div>
+            <p class="price-sub">pagamento único · sem mensalidade</p>
+
+            <ul class="price-list">
+              <li><svg class="icon"><use href="#i-check"></use></svg> Projeto completo</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> Guia de 28 páginas</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> 4 prompts de agente</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> Checklist de instalação</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> Acesso individual e seguro</li>
+            </ul>
+
+            <a class="btn btn-primary btn-lg btn-block" href="#oferta" data-checkout>
+              Comprar agora
+              <svg class="icon"><use href="#i-arrow"></use></svg>
+            </a>
+
+            <p class="price-guarantee"><svg class="icon"><use href="#i-shield"></use></svg> 7 dias de garantia · Pix, cartão ou boleto</p>
+            <p class="price-secure"><svg class="icon"><use href="#i-lock"></use></svg> Pagamento processado pelo checkout oficial</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEGURANÇA -->
+    <section class="section security" id="seguranca">
+      <div class="container split security-split">
+        <div class="split-left" data-reveal>
+          <p class="eyebrow">Entrega segura</p>
+          <h2>Seu acesso é seu.<br><span class="muted">Não é um link solto.</span></h2>
+          <p class="lead">Cada comprador recebe um acesso individual por e-mail. O download exige login e gera um link assinado que expira em minutos. Se o link vazar, ele não funciona para outra pessoa.</p>
+          <p class="security-small">Quer revender? Existe licença própria para isso. Fale com a gente.</p>
+        </div>
+
+        <div class="security-cards" data-reveal>
+          <article class="security-card">
+            <span class="feature-icon"><svg class="icon"><use href="#i-lock"></use></svg></span>
+            <h3>Login individual</h3>
+            <p>Acesso por e-mail, sem senha para esquecer. Cada conta é única.</p>
+          </article>
+          <article class="security-card">
+            <span class="feature-icon"><svg class="icon"><use href="#i-link"></use></svg></span>
+            <h3>Link assinado</h3>
+            <p>URL de download com validade de minutos e limite de dispositivos.</p>
+          </article>
+          <article class="security-card">
+            <span class="feature-icon"><svg class="icon"><use href="#i-key"></use></svg></span>
+            <h3>Licença e marca d'água</h3>
+            <p>Arquivos rastreáveis e ativação vinculada ao comprador.</p>
+          </article>
+
+          <div class="license-card" aria-hidden="true">
+            <div class="license-top"><span>LICENÇA</span><span class="license-dot"></span></div>
+            <p class="license-key">DCF-2026-••••-••••</p>
+            <div class="license-meta"><span>comprador@email.com</span><span>1/2 dispositivos</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Dúvidas</p>
+          <h2>Perguntas que travam a compra.</h2>
+          <p class="section-sub">Respostas diretas. Se ficar alguma, fale com a gente antes de comprar.</p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item">
+            <summary>Preciso saber programar?<svg class="icon"><use href="#i-chevron"></use></svg></summary>
+            <div class="faq-answer"><p>Não. O agente faz a parte técnica: instala dependências, configura o ambiente e sobe a aplicação. Você cola o prompt e responde às perguntas. O guia mostra cada passo.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Funciona no meu sistema?<svg class="icon"><use href="#i-chevron"></use></svg></summary>
+            <div class="faq-answer"><p>Windows, macOS e Linux. O agente detecta o sistema e instala Python, Node e ffmpeg. Em máquinas muito antigas ou sem permissão de administrador, pode ser necessário um ajuste — o Prompt 04 ajuda a diagnosticar.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Preciso pagar APIs?<svg class="icon"><use href="#i-chevron"></use></svg></summary>
+            <div class="faq-answer"><p>O fluxo básico roda sem chave nenhuma. Para qualidade máxima, OpenAI, ElevenLabs e outras APIs são pagas por uso. O guia mostra o que é obrigatório e o que é opcional, sem valores fixos.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Quanto tempo leva para começar?<svg class="icon"><use href="#i-chevron"></use></svg></summary>
+            <div class="faq-answer"><p>A instalação costuma levar cerca de 10 minutos com o agente. O primeiro Short depende do tamanho do vídeo: um clipe curto de 2 a 5 minutos costuma ficar pronto em 15 a 30 minutos.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Como recebo os arquivos?<svg class="icon"><use href="#i-chevron"></use></svg></summary>
+            <div class="faq-answer"><p>Após a confirmação do pagamento, você recebe um e-mail com o acesso à área de membros. Lá estão o projeto, o guia em PDF e os prompts. O acesso é individual e o download exige login.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Posso revender?<svg class="icon"><use href="#i-chevron"></use></svg></summary>
+            <div class="faq-answer"><p>A compra inclui licença de uso para os seus canais. Para revender o projeto ou distribuir para clientes, existe uma licença de revenda separada. Fale com a gente para conhecer as condições.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>E se eu não conseguir instalar?<svg class="icon"><use href="#i-chevron"></use></svg></summary>
+            <div class="faq-answer"><p>Você tem o Prompt 04 de diagnóstico, o guia passo a passo e suporte. Se não fizer sentido para você, a compra tem 7 dias de garantia.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>O pagamento é seguro?<svg class="icon"><use href="#i-chevron"></use></svg></summary>
+            <div class="faq-answer"><p>Sim. O checkout é processado por um provedor especializado, com criptografia e antifraude. Aceita Pix, cartão e boleto. Nenhum dado de cartão passa pelo nosso site.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section final-cta" id="comprar">
+      <div class="final-bg" aria-hidden="true">
+        <img src="assets/vector/hero-wave.svg" alt="">
+      </div>
+      <div class="container final-inner" data-reveal>
+        <p class="eyebrow">Comece hoje</p>
+        <h2>Pronto para parar de editar<br>e começar a publicar?</h2>
+        <p class="lead">Receba o projeto, o guia e os prompts. Em poucos minutos, sua fábrica está no ar.</p>
+        <a class="btn btn-primary btn-xl" href="#oferta" data-checkout>
+          Quero minha fábrica — R$ 49,90
+          <svg class="icon"><use href="#i-arrow"></use></svg>
+        </a>
+        <p class="final-note"><svg class="icon"><use href="#i-shield"></use></svg> 7 dias de garantia · acesso imediato · pagamento seguro</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#topo" aria-label="Dark Content Factory — início">
+          <img src="assets/vector/logo-mark.svg" alt="" width="32" height="32">
+          <span class="brand-text">Dark Content <b>Factory</b></span>
+        </a>
+        <p>Shorts com IA, do vídeo bruto à publicação.</p>
+      </div>
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#" data-legal="termos">Termos de uso</a>
+        <a href="#" data-legal="privacidade">Privacidade</a>
+        <a href="#" data-legal="contato">Contato</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Dark Content Factory. Todos os direitos reservados.</p>
+      <p>Resultados variam conforme conteúdo, configuração e canais.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
