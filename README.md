@@ -59,11 +59,14 @@ O site é 100% estático. Escolha uma opção:
 
 O arquivo `_headers` já configura cache e cabeçalhos de segurança.
 
-### Vercel
-1. Importe o repositório.
+### Vercel (recomendado para este site)
+1. Importe o repositório em https://vercel.com/new.
 2. **Framework preset:** Other.
-3. **Root directory:** `site`.
+3. **Root directory:**
+   - `.` se o repositório contém apenas o site (index.html na raiz);
+   - `site` se estiver usando o monorepo da fábrica.
 4. **Build command:** vazio. **Output directory:** `.`.
+5. Deploy. O `vercel.json` já aplica cache e cabeçalhos de segurança (o `_headers` é ignorado pela Vercel).
 
 ### Cloudflare Pages
 1. **Build command:** vazio.
@@ -93,6 +96,18 @@ window.DCF_CONFIG = {
 ```
 
 Os botões com `data-checkout` passam a abrir o checkout em nova aba. Sem URL, eles levam para a seção de oferta e exibem um toast de aviso — útil para testar a página antes de vender.
+
+### Kiwify — passo a passo
+
+1. Crie o produto em https://dashboard.kiwify.com.br como **produto digital**, preço **R$ 49,90**.
+2. Em **Checkout**, copie o link (ex.: `https://pay.kiwify.com.br/abc123`) e cole em `checkoutUrl` no `config.js`.
+3. Em **Entrega**, use a **área de membros** da Kiwify para liberar:
+   - o guia completo em PDF;
+   - o acesso/download da fábrica;
+   - instruções de instalação e uso.
+4. Ative **Pix, cartão e boleto**. Opcional: order bump ou upsell.
+5. Faça um teste real com cupom de 100% ou ambiente de teste antes de divulgar.
+6. Só prometa “link assinado” ou “limite de dispositivos” se isso estiver implementado. Com a área de membros da Kiwify, a promessa correta é **login individual + conteúdo protegido**.
 
 ---
 
