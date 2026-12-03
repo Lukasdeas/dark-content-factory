@@ -677,6 +677,32 @@ h3 { font-weight: 600; line-height: 1.25; }
 .panel-notes span { display: inline-flex; align-items: center; gap: 6px; }
 .panel-notes .icon { width: 13px; height: 13px; color: var(--lime); }
 
+/* ---------- Demo video ---------- */
+.demo-frame {
+  margin: 0;
+  padding: 14px;
+  background: var(--bg-2);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+.demo-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: calc(var(--radius-lg) - 8px);
+  background: #08080a;
+}
+.demo-video:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+.demo-frame figcaption {
+  margin: 12px 4px 0;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--muted-2);
+  text-align: center;
+}
+
 /* Review mockup */
 .review-mock { background: #09090b; border: 1px solid #2a2a31; border-radius: 12px; padding: 20px; }
 .review-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 16px; }

@@ -190,7 +190,7 @@ site/
     ├── fonts/                 # Poppins, Anton, Bebas (WOFF2)
     ├── img/                   # screenshots WebP, OG image, touch icon
     ├── vector/                # logo, onda e retrato (VectorCraft)
-    └── video/                 # loop do hero (EffectCraft) + poster
+    └── video/                 # loop do hero + demo 30s (EffectCraft) + posters
 ```
 
 ---
@@ -206,6 +206,7 @@ site/
 - [ ] Testar menu mobile em 390 px.
 - [ ] Testar `termos.html` e `privacidade.html`.
 - [ ] Conferir que o vídeo do hero tem poster e respeita `prefers-reduced-motion`.
+- [ ] Testar o vídeo demo (`#demo`): play, pausa, poster e legibilidade no mobile.
 - [ ] Rodar Lighthouse mobile (meta: performance e acessibilidade ≥ 90).
 - [ ] Confirmar que nenhum segredo, `.env` ou chave de API está no pacote publicado.
 - [ ] Remover `qa.html` (harness de screenshot) — **não publicar**.
@@ -217,6 +218,7 @@ site/
 - **Trocar preço:** `config.js` + textos do `index.html` + JSON-LD + checkout.
 - **Trocar screenshots:** substitua os WebP em `assets/img/` mantendo os nomes, ou ajuste os `src` e as dimensões `width`/`height`.
 - **Trocar o vídeo do hero:** exporte WebM + poster em `assets/video/` e mantenha `hero-aurora.webm` / `hero-poster.webp`.
+- **Trocar o vídeo demo:** substitua `assets/video/dcf-demo.mp4` e `dcf-demo-poster.webp` (30s, 1920×1080, sem áudio). O vídeo é gerado no EffectCraft; mantenha o master fora do repositório público.
 - **Atualizar o guia:** gere o PDF em `docs/material/build/guia-completo.pdf` e suba na área de membros (não no site).
 - **Adicionar pixel:** cole o snippet antes de `config.js` e libere o domínio na CSP de `_headers`.
 
